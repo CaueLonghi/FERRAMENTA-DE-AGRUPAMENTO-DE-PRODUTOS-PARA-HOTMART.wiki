@@ -8,5 +8,5 @@ Eduardo Martins dos Santos - 32216718
 <hr>
 Guilherme Shih Chen Liu - 32246897
 <hr>
-Henrico Maia Fagundes - 
+Henrico Maia Fernandes Fagundes - 32240872
 <hr>
