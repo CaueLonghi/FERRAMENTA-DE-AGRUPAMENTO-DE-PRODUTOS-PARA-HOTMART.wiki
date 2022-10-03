@@ -11,3 +11,4 @@ A ferramenta consiste em um site que agrupa itens em alta no mercado, conhecido 
 7. Estabilidade do sistema, tempo de envio, tempo para aprovação do produto e embalo
 8. Queda de sistema, erros de classificação, erros de comunicação (cliente final e fornecedor), erros no método de pagamento e falsificação de IP.
 
+![image](https://user-images.githubusercontent.com/99998378/193496650-194eebd1-99b0-451a-980a-9baec19ce8d4.png)
