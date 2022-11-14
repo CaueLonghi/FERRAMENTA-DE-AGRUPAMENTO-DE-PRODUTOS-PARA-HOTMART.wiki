@@ -1,7 +1,8 @@
 # Acessar as paginas na seção _pages_ a direita da pagina
 <hr>
 </hr>
-# Integrantes:
+
+**Integrantes:**
 
 Cauê Oliveira Longhi - 32246536
 <hr>
